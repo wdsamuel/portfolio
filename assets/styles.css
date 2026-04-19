@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+}
+
+.header a.active {
+  background-color: #555;
+}
+
+.content {
+  padding: 20px;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #333;
+  color: white;
+}
