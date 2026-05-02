@@ -2,8 +2,8 @@ window.portfolioContent = {
   skills: [
     {
       tag: "Mobile",
-      title: "Mobile application delivery",
-      description: "Android and cross-platform product work across procurement, learning, community, utility, and consumer applications."
+      title: "Mobile Applications delivery",
+      description: "Cross-platform product work across procurement, learning, community, utility, and consumer applications."
     },
     {
       tag: "Platforms",
@@ -13,113 +13,117 @@ window.portfolioContent = {
     {
       tag: "Leadership",
       title: "Technical and product leadership",
-      description: "Leading application delivery, founding product teams, consulting on architecture, and translating business goals into maintainable systems."
+      description: "Leading application delivery, founding product teams, consulting on architecture, and translating business goals and ideas into robust systems."
     },
     {
       tag: "Research",
-      title: "Research software and analytics",
-      description: "Developing software and computational tools for health research, reproducible analytics, and institutional capacity strengthening."
+      title: "Researching software and its engineering principles",
+      description: "Developing safe software for software itself, for health, finance, and energy systems."
     },
     {
       tag: "Infrastructure",
       title: "Smart infrastructure systems",
-      description: "Working on utility applications, smart grid pilots, monitoring concepts, and digital transformation in electricity distribution."
+      description: "Working on utility applications, smart grids implementation, monitoring concepts, and digital transformation in electricity distribution."
     },
     {
       tag: "AI",
       title: "Applied AI and assistive systems",
-      description: "Applying AI, sensing, and cyber-physical systems thinking to accessibility, smart grid, and practical automation problems."
+      description: "Applying AI, sensing, and cyber-physical systems thinking to accessibility, smart grids, and practical automation problems."
     }
   ],
   projects: [
     {
-      status: "Mobile developer / Omni Tech",
+      status: "Software Engineer - Mobile ,  Omni Tech",
       title: "PPDA App",
       period: "Jul 2023 - Dec 2023",
       description: "Contributed to the PPDA mobile app while working as a mobile developer at Omni Tech.",
-      tags: ["Mobile", "Public sector", "Android"],
+      tags: ["Mobile", "Public sector"],
       image: "/portfolio/assets/ppda_project_artifact_omnitech.jpg?v=20260502-3",
       url: "https://play.google.com/store/apps/details?id=org.newwave.ppda_app"
     },
     {
-      status: "Mobile developer / Omni Tech",
+      status: "Software Engineer - Mobile ,  Omni Tech",
       title: "Kenga",
       period: "Jul 2023 - Dec 2023",
       description: "Contributed to the Kenga mobile app during the Omni Tech mobile development engagement.",
-      tags: ["Mobile", "Android", "Product delivery"],
+      tags: ["Mobile", "Product delivery", "Government"],
       image: "/portfolio/assets/omnitech_services.jpg?v=20260502-3",
       url: "https://play.google.com/store/search?q=kenga&c=apps"
     },
     {
-      status: "Founding team / Vuga now Marz",
+      status: "Founding Product Team,  Marz Limited",
       title: "Vuga",
       period: "Jan 2024 - Present",
-      description: "Part of the founding team building Vuga, a product that later evolved under Marz.",
-      tags: ["Startup", "Product", "Platform"],
+      description: "Part of the founding team behind Vuga, a product that later evolved under Marz.",
+      tags: ["Startup", "Product", "Platform", "Fintech"],
+      image : "/portfolio/assets/vuga.png?v=20260502-3",
       url: "https://vugaafrica.com/"
     },
     {
-      status: "CIO / RapaHRM Uganda Limited",
-      title: "RapaHRM",
+      status: "CIO , Rapharm Uganda Limited",
+      title: "Rapharm",
       period: "Apr 2022 - Dec 2024",
-      description: "Led technology direction and product delivery for RapaHRM Uganda Limited's digital commerce presence.",
-      tags: ["Leadership", "E-commerce", "Operations"],
+      description: "Led technology direction and product delivery for Rapharm Uganda Limited's digital commerce presence.",
+      tags: ["Leadership", "E-commerce", "Operations", "Health Tech"],
+      image: "/portfolio/assets/rapharm.jpg?v=20260502-3",
       url: "https://rapharm.shop/"
     },
     {
-      status: "Co-founder / Marz Limited",
+      status: "Founding Product Team, Marz Limited",
       title: "Uniwealth",
       period: "Jan 2024 - Present",
       description: "Part of the co-founding team behind Uniwealth, contributing product and software leadership.",
       tags: ["Fintech", "Startup", "Co-founder"],
+      image: "/portfolio/assets/uniwealth.jpg?v=20260502-3",
       url: "https://uniwealthapp.com/"
     },
     {
-      status: "Company platform",
+      status: "Company Platform, Marz Limited",
       title: "Marz",
       period: "Jan 2024 - Present",
-      description: "Contributing to Marz as a company and product platform for building digital products.",
-      tags: ["Company", "Product studio", "Web"],
+      description: "Contributing to Marz as a company and product platform for building fintech products such as MarzPay.",
+      tags: ["Company", "Product studio", "Web", "Fintech"],
+      image : "portfolio/assets/marz.png?v=20260502-3",
       url: "https://wearemarz.com/"
     },
     {
-      status: "Application delivery",
+      status: "Application Delivery, Virah",
       title: "Virah",
       period: "2025",
       description: "Worked on Virah, a mobile application available on Google Play.",
-      tags: ["Mobile", "Android", "Consumer app"],
+      tags: ["Mobile", "Consumer App", "Fintech"],
       image: "/portfolio/assets/virah.jpg?v=20260502-3",
       url: "https://play.google.com/store/apps/details?id=com.virah.virahapp"
     },
     {
-      status: "Lead applications developer / UEDCL",
+      status: "Lead Applications Engineer,  UEDCL",
       title: "UEDCL Light App",
       period: "Apr 2025 - Present",
-      description: "Lead applications development work supporting UEDCL's customer-facing digital utility services.",
-      tags: ["Utility", "Mobile", "Enterprise"],
+      description: "Lead applications engineering and development work supporting UEDCL's customer-facing digital utility services.",
+      tags: ["Utility", "Mobile", "Enterprise", "National Infrastructure"],
       image: "/portfolio/assets/uedcl_light_app.jpg?v=20260502-3",
       url: "https://play.google.com/store/search?q=uedcl%20light%20app&c=apps"
     },
     {
-      status: "Undergraduate dissertation / Makerere University",
+      status: "Undergraduate Dissertation, Makerere University",
       title: "Smart Wearable Assistive Vision System",
       period: "2023 - 2024",
       description: "Undergraduate dissertation research on a smart wearable assistive vision system for visually impaired users.",
-      tags: ["Assistive tech", "Research", "Makerere"],
+      tags: ["Assistive tech", "Research", "Makerere", "Computer vision", "Embedded systems", "Accessibility", "Health tech"],
       image: "/portfolio/assets/BSE_swa_project_artifact.jpg?v=20260502-3",
       url: "https://dissertations.mak.ac.ug/handle/20.500.12281/18107"
     },
     {
-      status: "Extended research",
+      status: "Extensive research, Makerere University",
       title: "Real-Time Smart Wearable Assistive Vision System",
       period: "2024 - 2025",
-      description: "Forward research that extends the undergraduate dissertation into a real-time smart assistive system direction.",
-      tags: ["Computer vision", "IoT", "Accessibility"],
+      description: "Research that extends the undergraduate dissertation into a real-time smart assistive system.",
+      tags: ["Computer vision", "IoT", "Accessibility", "AI", "Health tech"],
       image: "/portfolio/assets/swa_training_graph_artifact.jpg?v=20260502-3",
       url: "/portfolio/docs/Real_Time_Smart_Wearable_Assistive__SWA__Vision_System_for_the_Visually_Impaired.pdf"
     },
     {
-      status: "Smart grid research",
+      status: "Smart Grid Research, UEDCL",
       title: "Smart Grid Pilot Uganda",
       period: "2025 - Present",
       description: "Smart grid pilot and research work focused on digitisation, monitoring, forecasting, and intelligent control concepts for Uganda's electricity distribution context.",
@@ -128,7 +132,7 @@ window.portfolioContent = {
       url: "/portfolio/docs/AI_Driven_Smart_Grid_and_Power_Distribution_in_Uganda__2030%202.pdf"
     },
     {
-      status: "Research software developer / IDI",
+      status: "Research Software Engineer, Infectious Diseases Institute(IDI)",
       title: "TSCA",
       period: "Feb 2026 - Present",
       description: "Supporting the Training and Capacity Strengthening Programme at IDI, designed to build sustainable capacity at individual, institutional, and network levels.",
@@ -137,24 +141,25 @@ window.portfolioContent = {
       url: "https://csa.idi.co.ug/"
     },
     {
-      status: "Lead software engineer / Sumic IT Solutions",
+      status: "Lead Software Engineer, Sumic IT Solutions",
       title: "Worket",
       period: "Jul 2024 - Jan 2026",
       description: "Led software engineering work on Worket Connect while at Sumic IT Solutions.",
-      tags: ["SaaS", "Lead engineering", "Web"],
+      tags: ["SaaS", "Mobile", "Lead engineering", "Web", "EduTech"],
       image: "/portfolio/assets/worket.jpg?v=20260502-3",
       url: "https://worketconnect.com/"
     },
     {
-      status: "Lead software engineer / Sumic IT Solutions",
+      status: "Lead Software Engineer, Sumic IT Solutions",
       title: "EBP App",
       period: "Jul 2024 - Jan 2026",
       description: "Worked on EBP App under Sumic IT Solutions as part of the same lead engineering engagement.",
-      tags: ["Web app", "Platform", "Delivery"],
+      tags: ["Web app", "Mobile", "Platform", "Delivery"],
+      image: "/portfolio/assets/ebp_app.jpg?v=20260502-3",
       url: "https://ebp-app.com/"
     },
     {
-      status: "Lead software engineer / Sumic IT Solutions",
+      status: "Lead Software Engineer, Sumic IT Solutions",
       title: "Curator AI",
       period: "Jul 2024 - Jan 2026",
       description: "Worked on Curator AI, an AI-enabled product under Sumic IT Solutions.",
@@ -163,73 +168,75 @@ window.portfolioContent = {
       url: "https://curatorai.net/"
     },
     {
-      status: "Technical consultant",
+      status: "Technical Consultant, Fvital - JICA",
       title: "Fvital",
       period: "Jul 2024 - Dec 2024",
-      description: "Foreign technical consultant contract supporting Fvital's technology work.",
+      description: "Foreign technical consultant contract to lead development of fvital a neonatal resuciation support application.",
       tags: ["Consulting", "Health tech", "Contract"],
+      image: "/portfolio/assets/fvital.png?v=20260502-3",
       url: "https://fvital.tech/"
     },
     {
-      status: "Technical consultant / Velocity Tech Kenya",
+      status: "Technical Consultant, Velocity Tech Kenya",
       title: "Velocity Tech, Devon and Stabex Portals",
       period: "Nov 2025 - Jan 2026",
       description: "Technical consulting contract covering Velocity Tech's website and portal work for Devon and Stabex Uganda.",
       tags: ["Consulting", "Portals", "Web"],
-      image: "/portfolio/assets/rug_and_ride_project_under_velocity.jpg?v=20260502-3",
+      image: "/portfolio/assets/velocity_ke.png?v=20260502-3",
       url: "https://www.velocitytech.co.ke/"
     },
     {
-      status: "Technical consultant",
+      status: "Technical Consultant, J-AIC - JICA",
       title: "J-AIC",
       period: "Jan 2025 - Jul 2025",
       description: "Technical consulting contract supporting J-AIC systems and digital product delivery.",
       tags: ["Consulting", "Web", "Systems"],
+      image : "/portfolio/assets/j-aic.png?v=20260502-3",
       url: "https://j-aic.com/"
     }
   ],
   experience: [
     {
       organization: "Infectious Diseases Institute - Makerere University",
-      role: "Research Software Developer",
+      role: "Research Software Engineer",
       period: "Feb 2026 - Present",
       location: "Kampala, Uganda",
       logo: "/portfolio/assets/idi.png?v=20260502-3",
-      summary: "Developing research software and computational tools supporting health innovation, epidemiological research, digital health systems, and capacity strengthening."
+      summary: "Investigating and Engineering software for health innovation, epidemiological research, digital health systems, and capacity strengthening."
     },
     {
       organization: "Uganda Electricity Distribution Company Limited",
-      role: "Lead Applications Developer",
+      role: "Lead Applications Engineer",
       period: "Apr 2025 - Present",
       location: "Kampala, Uganda",
       logo: "/portfolio/assets/uedcl.jpg?v=20260502-3",
-      summary: "Leading application development work for digital infrastructure systems supporting national electricity distribution operations."
+      summary: "Leading application engineering and investigation work for digital infrastructure systems supporting national electricity distribution operations."
     },
     {
       organization: "Sumic IT Solutions",
       role: "Lead Software Engineer",
       period: "Jul 2024 - Jan 2026",
       location: "Remote / Uganda",
-      summary: "Led software delivery across Worket, EBP App, and Curator AI."
+      summary: "Led software delivery across systems such as Worket, EBP App, and Curator AI under JICA program"
     },
     {
       organization: "UMEME Limited",
-      role: "Solutions Developer",
+      role: "Solutions Engineer",
       period: "Dec 2023 - Mar 2025",
       location: "Kampala, Uganda",
       logo: "/portfolio/assets/umeme.jpg?v=20260502-3",
-      summary: "Built enterprise software systems supporting operations, digitisation, and infrastructure monitoring."
+      summary: "Built enterprise software systems supporting operations, digitisation, and infrastructure resilience for Uganda's largest electricity distribution company."
     },
     {
-      organization: "Marz Limited / Vuga",
-      role: "Co-founder and founding product team",
+      organization: "Marz Limited",
+      role: "Co-Founder",
       period: "Jan 2024 - Present",
       location: "Uganda",
-      summary: "Contributing to startup product strategy and digital product development across Vuga, Marz, and Uniwealth."
+      summary: "Contributing to fintech products.  strategy and digital product development across Vuga, Marz, and Uniwealth."
     },
     {
       organization: "Omni Tech",
-      role: "Mobile Developer",
+      role: "Software Engineer - Mobile",
       period: "Jul 2023 - Dec 2023",
       location: "Uganda",
       summary: "Worked on mobile application delivery including PPDA and Kenga."
@@ -241,8 +248,8 @@ window.portfolioContent = {
     period: "2019 - 2023",
     logo: "/portfolio/assets/makerere_university.jpg?v=20260502-3",
     degree: "Bachelor of Science in Software Engineering",
-    result: "Graduated January 31, 2024 with Honours Degree II.i, presented as 3.5/4.0 for portfolio summary.",
-    project: "Undergraduate dissertation: Smart Wearable Assistive Vision System for the Visually Impaired",
+    result: "Graduated January 31, 2024 with Honours Degree.",
+    project: "Undergraduate Dissertation: Smart Wearable Assistive Vision System for the Visually Impaired",
     coursework: [
       "Artificial Intelligence",
       "Embedded Systems",
@@ -276,12 +283,12 @@ window.portfolioContent = {
     },
     {
       title: "BSE 23/3 Final Year Project Book",
-      description: "Final year project book documentation package.",
+      description: "Final year project book documentation.",
       url: "/portfolio/docs/BSE_23_3%20SWA%20Final%20Year%20Project%20Book.pdf"
     },
     {
       title: "ServiceNow Certified System Administrator",
-      description: "Public credential certificate available in the repository documents.",
+      description: "Public credential certificate.",
       url: "/portfolio/docs/ServiceNowCSA.pdf"
     }
   ],
@@ -314,31 +321,31 @@ window.portfolioContent = {
       year: "2018"
     },
     {
-      title: "Distinguished Employee of the Year",
+      title: "Distinguished Employee of the Year 2024",
       description: "UMEME recognition.",
-      year: "2025",
+      year: "2024",
       image: "/portfolio/assets/umeme_certificate_of_recognition.jpg?v=20260502-3"
     }
   ],
   interests: [
     {
       title: "AI and research communities",
-      description: "Attending technical communities and conferences that sharpen applied AI and research software practice.",
+      description: "Attending technical communities and conferences that sharpen applied AI and research software practice e.g Indaba AI conference 2025 Rwanda.",
       image: "/portfolio/assets/wds_at_indaba_ai_conference_rwanda_2025.jpg?v=20260502-3"
     },
     {
       title: "Developer ecosystems",
-      description: "Learning and building around African developer infrastructure, payments, APIs, and startup product communities.",
+      description: "Learning and building around African developer infrastructure, payments, APIs, and startup product communities (e.g., Africastalking Conference 2025).",
       image: "/portfolio/assets/wds_at_africastalking_conference_2025.jpg?v=20260502-3"
     },
     {
       title: "Events and service",
-      description: "Participating in organized community events and operational support roles outside day-to-day engineering work.",
+      description: "Participating in organized community events and operational support roles outside day-to-day engineering work (Ushering Phaneroo Ministries).",
       image: "/portfolio/assets/wds%20as%20an%20usher.jpg?v=20260502-3"
     },
     {
       title: "Companion time",
-      description: "A quieter personal side outside software, research, and consulting work.",
+      description: "A quieter personal side outside software, research, and consulting work (Lover of Pets and Football).",
       image: "/portfolio/assets/wds_pet.jpg?v=20260502-3"
     }
   ]
