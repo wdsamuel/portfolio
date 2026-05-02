@@ -1,4 +1,11 @@
-const content = window.portfolioContent || { skills: [], projects: [], documents: [] };
+const content = window.portfolioContent || {
+  skills: [],
+  projects: [],
+  experience: [],
+  publications: [],
+  awards: [],
+  interests: []
+};
 
 const createElement = (tagName, className, text) => {
   const element = document.createElement(tagName);
@@ -51,8 +58,8 @@ const renderProjects = () => {
     project.tags.forEach((tag) => tags.append(createElement("li", "", tag)));
     card.append(tags);
 
-    const link = createElement("a", "button button-secondary", "Open document");
-    link.href = project.document;
+    const link = createElement("a", "button button-secondary", "Open project");
+    link.href = project.url;
     link.target = "_blank";
     link.rel = "noopener";
     card.append(link);
@@ -61,13 +68,13 @@ const renderProjects = () => {
   });
 };
 
-const renderDocuments = () => {
-  const container = document.querySelector("[data-documents]");
+const renderPublications = () => {
+  const container = document.querySelector("[data-publications]");
   if (!container) {
     return;
   }
 
-  content.documents.forEach((documentItem) => {
+  content.publications.forEach((documentItem) => {
     const card = createElement("article", "document-card");
     const detail = createElement("div", "");
     detail.append(createElement("h3", "", documentItem.title));
@@ -80,6 +87,57 @@ const renderDocuments = () => {
 
     card.append(detail);
     card.append(link);
+    container.append(card);
+  });
+};
+
+const renderAwards = () => {
+  const container = document.querySelector("[data-awards]");
+  if (!container) {
+    return;
+  }
+
+  content.awards.forEach((award) => {
+    const card = createElement("article", "award-card");
+    if (award.image) {
+      const image = createElement("img", "award-logo");
+      image.src = award.image;
+      image.alt = `${award.title} visual`;
+      card.append(image);
+    } else {
+      card.append(createElement("span", "award-mark", award.year.slice(0, 4)));
+    }
+    card.append(createElement("p", "award-year", award.year));
+    card.append(createElement("h3", "", award.title));
+    card.append(createElement("p", "", award.description));
+    if (award.url) {
+      const link = createElement("a", "text-link award-link", "View reference");
+      link.href = award.url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      card.append(link);
+    }
+    container.append(card);
+  });
+};
+
+const renderInterests = () => {
+  const container = document.querySelector("[data-interests]");
+  if (!container) {
+    return;
+  }
+
+  content.interests.forEach((interest) => {
+    const card = createElement("article", "interest-card");
+    const image = createElement("img", "interest-image");
+    image.src = interest.image;
+    image.alt = `${interest.title} visual`;
+    card.append(image);
+
+    const detail = createElement("div", "interest-detail");
+    detail.append(createElement("h3", "", interest.title));
+    detail.append(createElement("p", "", interest.description));
+    card.append(detail);
     container.append(card);
   });
 };
@@ -112,9 +170,11 @@ const renderExperience = () => {
     entry.append(header);
     entry.append(createElement("p", "timeline-summary", item.summary));
 
-    const list = createElement("ul", "timeline-list");
-    item.highlights.forEach((highlight) => list.append(createElement("li", "", highlight)));
-    entry.append(list);
+    if (item.highlights && item.highlights.length) {
+      const list = createElement("ul", "timeline-list");
+      item.highlights.forEach((highlight) => list.append(createElement("li", "", highlight)));
+      entry.append(list);
+    }
     container.append(entry);
   });
 };
@@ -202,6 +262,8 @@ renderSkills();
 renderProjects();
 renderExperience();
 renderEducation();
-renderDocuments();
+renderPublications();
+renderAwards();
+renderInterests();
 bindNavigation();
 setCurrentYear();
