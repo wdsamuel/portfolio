@@ -1,0 +1,180 @@
+const content = window.portfolioContent || { skills: [], projects: [], documents: [] };
+
+const createElement = (tagName, className, text) => {
+  const element = document.createElement(tagName);
+  if (className) {
+    element.className = className;
+  }
+  if (text) {
+    element.textContent = text;
+  }
+  return element;
+};
+
+const renderSkills = () => {
+  const container = document.querySelector("[data-skills]");
+  if (!container) {
+    return;
+  }
+
+  content.skills.forEach((skill) => {
+    const card = createElement("article", "skill-card");
+    card.append(createElement("span", "skill-tag", skill.tag));
+    card.append(createElement("h3", "", skill.title));
+    card.append(createElement("p", "", skill.description));
+    container.append(card);
+  });
+};
+
+const renderProjects = () => {
+  const container = document.querySelector("[data-projects]");
+  if (!container) {
+    return;
+  }
+
+  content.projects.forEach((project) => {
+    const card = createElement("article", "project-card");
+    card.append(createElement("span", "project-status", project.status));
+    card.append(createElement("h3", "", project.title));
+    card.append(createElement("p", "", project.description));
+
+    const tags = createElement("ul", "project-meta");
+    project.tags.forEach((tag) => tags.append(createElement("li", "", tag)));
+    card.append(tags);
+
+    const link = createElement("a", "button button-secondary", "Open document");
+    link.href = project.document;
+    link.target = "_blank";
+    link.rel = "noopener";
+    card.append(link);
+
+    container.append(card);
+  });
+};
+
+const renderDocuments = () => {
+  const container = document.querySelector("[data-documents]");
+  if (!container) {
+    return;
+  }
+
+  content.documents.forEach((documentItem) => {
+    const card = createElement("article", "document-card");
+    const detail = createElement("div", "");
+    detail.append(createElement("h3", "", documentItem.title));
+    detail.append(createElement("p", "", documentItem.description));
+
+    const link = createElement("a", "button button-secondary", "View PDF");
+    link.href = documentItem.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+
+    card.append(detail);
+    card.append(link);
+    container.append(card);
+  });
+};
+
+const renderExperience = () => {
+  const container = document.querySelector("[data-experience]");
+  if (!container) {
+    return;
+  }
+
+  content.experience.forEach((item) => {
+    const entry = createElement("article", "timeline-item");
+    const header = createElement("div", "timeline-header");
+    const titleGroup = createElement("div", "");
+    titleGroup.append(createElement("h3", "", item.role));
+    titleGroup.append(createElement("p", "timeline-organization", item.organization));
+
+    const meta = createElement("p", "timeline-meta", `${item.period} | ${item.location}`);
+    header.append(titleGroup);
+    header.append(meta);
+    entry.append(header);
+    entry.append(createElement("p", "timeline-summary", item.summary));
+
+    const list = createElement("ul", "timeline-list");
+    item.highlights.forEach((highlight) => list.append(createElement("li", "", highlight)));
+    entry.append(list);
+    container.append(entry);
+  });
+};
+
+const renderEducation = () => {
+  const container = document.querySelector("[data-education]");
+  const education = content.education;
+  if (!container || !education) {
+    return;
+  }
+
+  const heading = createElement("div", "education-header");
+  const titleGroup = createElement("div", "");
+  titleGroup.append(createElement("h3", "", education.degree));
+  titleGroup.append(createElement("p", "timeline-organization", `${education.institution}, ${education.location}`));
+  heading.append(titleGroup);
+  heading.append(createElement("p", "timeline-meta", education.period));
+
+  const coursework = createElement("ul", "coursework-list");
+  education.coursework.forEach((course) => coursework.append(createElement("li", "", course)));
+
+  container.append(heading);
+  container.append(createElement("p", "timeline-summary", education.result));
+  container.append(createElement("p", "timeline-summary", education.project));
+  container.append(coursework);
+};
+
+const bindNavigation = () => {
+  const toggle = document.querySelector("[data-nav-toggle]");
+  const nav = document.querySelector("[data-nav]");
+  const links = [...document.querySelectorAll(".site-nav a")];
+  const sections = links
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    links.forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+        links.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+        });
+      });
+    },
+    { rootMargin: "-40% 0px -55% 0px" }
+  );
+
+  sections.forEach((section) => observer.observe(section));
+};
+
+const setCurrentYear = () => {
+  const year = document.querySelector("[data-current-year]");
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+};
+
+renderSkills();
+renderProjects();
+renderExperience();
+renderEducation();
+renderDocuments();
+bindNavigation();
+setCurrentYear();

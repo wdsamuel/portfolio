@@ -3,36 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of David Samuel Wogute, research-oriented software engineer working across applied AI, research computing, cyber-physical systems, and infrastructure digitisation.">
+    <title>David Samuel Wogute | Software Engineering Portfolio</title>
     <link rel="stylesheet" href="assets/styles.css">
-    <title>Portfolio</title>
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <header class="site-header" data-header>
+        <a class="brand" href="#home" aria-label="David Samuel Wogute home">
+            <span class="brand-mark">DS</span>
+            <span>
+                <strong>David Samuel Wogute</strong>
+                <small>Software Engineer</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle>
+            <span class="sr-only">Toggle navigation</span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#documents">Documents</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
+
     <main>
-        <section id="home"><h2>Home</h2><p>This is a placeholder for the home section.</p></section>
-        <section id="about"><h2>About</h2><p>This is a placeholder for the about section.</p></section>
-        <section id="skills"><h2>Skills</h2><p>This is a placeholder for the skills section.</p></section>
-        <section id="projects"><h2>Projects</h2><p>This is a placeholder for the projects section.</p></section>
-        <section id="experience"><h2>Experience</h2><p>This is a placeholder for the experience section.</p></section>
-        <section id="education"><h2>Education</h2><p>This is a placeholder for the education section.</p></section>
-        <section id="contact"><h2>Contact</h2><p>This is a placeholder for the contact section.</p></section>
+        <section class="hero section-band" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Research Software Engineering / Applied AI / Cyber-Physical Systems</p>
+                <h1>Building research software, intelligent systems, and digital infrastructure for real-world impact.</h1>
+                <p class="hero-copy">
+                    I work at the intersection of software engineering, applied artificial intelligence,
+                    health research systems, intelligent sensing, and national infrastructure digitisation.
+                </p>
+                <div class="hero-actions" aria-label="Primary actions">
+                    <a class="button button-primary" href="#projects">View projects</a>
+                    <a class="button button-secondary" href="docs/DAVID%20SAMUEL%20WOGUTE_CV_A%20(3).pdf" target="_blank" rel="noopener">Open resume</a>
+                </div>
+            </div>
+
+            <aside class="profile-panel" aria-label="Portfolio summary">
+                <div class="profile-stat">
+                    <span>Focus</span>
+                    <strong>AI, HPC, IoT</strong>
+                </div>
+                <div class="profile-stat">
+                    <span>Current work</span>
+                    <strong>Health research systems</strong>
+                </div>
+                <div class="profile-stat">
+                    <span>Location</span>
+                    <strong>Kampala, Uganda</strong>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section-band" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">About</p>
+                <h2>Research-oriented software engineer focused on systems that serve healthcare, accessibility, and infrastructure.</h2>
+            </div>
+            <div class="two-column">
+                <p>
+                    I have a background in software engineering, applied artificial intelligence, and
+                    cyber-physical systems. I currently contribute to research computing and digital
+                    innovation at the Infectious Diseases Institute, Makerere University, supporting
+                    health research systems, scientific software, and data-driven analytics.
+                </p>
+                <p>
+                    I also work on national-scale infrastructure digitisation through smart grid software
+                    systems in Uganda's electricity distribution sector. My interests include robotics,
+                    artificial intelligence, high-performance computing, and intelligent sensing systems
+                    for African healthcare, accessibility, and infrastructure challenges.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-band muted" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">Capabilities</p>
+                <h2>Technical areas I can take from idea to working product.</h2>
+            </div>
+            <div class="skill-grid" data-skills></div>
+        </section>
+
+        <section class="section-band" id="projects">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow">Selected Work</p>
+                    <h2>Projects grounded in real user and infrastructure problems.</h2>
+                </div>
+                <a class="text-link" href="#documents">Research documents</a>
+            </div>
+            <div class="project-grid" data-projects></div>
+        </section>
+
+        <section class="section-band muted" id="experience">
+            <div class="section-heading">
+                <p class="eyebrow">Experience</p>
+                <h2>Professional work across health research and national infrastructure systems.</h2>
+            </div>
+            <div class="timeline" data-experience></div>
+        </section>
+
+        <section class="section-band" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">Education</p>
+                <h2>Software engineering foundation from Makerere University.</h2>
+            </div>
+            <div class="education-card" data-education></div>
+        </section>
+
+        <section class="section-band muted" id="documents">
+            <div class="section-heading">
+                <p class="eyebrow">Published Documents</p>
+                <h2>Resume and project documents available from this repository.</h2>
+            </div>
+            <div class="document-list" data-documents></div>
+        </section>
+
+        <section class="section-band contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Contact</p>
+                <h2>Let us discuss a role, collaboration, or technical build.</h2>
+            </div>
+            <div class="contact-actions">
+                <a class="button button-primary" href="mailto:wogutedavidsamuel@gmail.com">Email me</a>
+                <a class="button button-secondary" href="tel:+256772722999">Call</a>
+                <a class="button button-secondary" href="https://github.com/wdsamuel" target="_blank" rel="noopener">GitHub profile</a>
+                <a class="button button-secondary" href="https://wdsamuel.github.io/portfolio/" target="_blank" rel="noopener">Live site</a>
+            </div>
+            <p class="contact-note">Kampala, Uganda | wogutedavidsamuel@gmail.com | +256 772 722999</p>
+        </section>
     </main>
-    <footer>
-        <p>© 2026 Your Name</p>
+
+    <footer class="site-footer">
+        <p>&copy; <span data-current-year></span> David Samuel Wogute. Built for GitHub Pages.</p>
     </footer>
+
+    <script src="assets/content.js"></script>
     <script src="assets/main.js"></script>
 </body>
 </html>
