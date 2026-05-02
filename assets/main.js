@@ -34,6 +34,15 @@ const renderProjects = () => {
 
   content.projects.forEach((project) => {
     const card = createElement("article", "project-card");
+    if (project.image) {
+      const visual = createElement("div", "project-visual");
+      const image = createElement("img", "");
+      image.src = project.image;
+      image.alt = `${project.title} visual`;
+      visual.append(image);
+      card.append(visual);
+    }
+
     card.append(createElement("span", "project-status", project.status));
     card.append(createElement("h3", "", project.title));
     card.append(createElement("p", "", project.description));
@@ -84,12 +93,21 @@ const renderExperience = () => {
   content.experience.forEach((item) => {
     const entry = createElement("article", "timeline-item");
     const header = createElement("div", "timeline-header");
+    const identity = createElement("div", "timeline-identity");
+    if (item.logo) {
+      const logo = createElement("img", "timeline-logo");
+      logo.src = item.logo;
+      logo.alt = `${item.organization} logo`;
+      identity.append(logo);
+    }
+
     const titleGroup = createElement("div", "");
     titleGroup.append(createElement("h3", "", item.role));
     titleGroup.append(createElement("p", "timeline-organization", item.organization));
+    identity.append(titleGroup);
 
     const meta = createElement("p", "timeline-meta", `${item.period} | ${item.location}`);
-    header.append(titleGroup);
+    header.append(identity);
     header.append(meta);
     entry.append(header);
     entry.append(createElement("p", "timeline-summary", item.summary));
@@ -109,10 +127,19 @@ const renderEducation = () => {
   }
 
   const heading = createElement("div", "education-header");
+  const identity = createElement("div", "timeline-identity");
+  if (education.logo) {
+    const logo = createElement("img", "timeline-logo");
+    logo.src = education.logo;
+    logo.alt = `${education.institution} logo`;
+    identity.append(logo);
+  }
+
   const titleGroup = createElement("div", "");
   titleGroup.append(createElement("h3", "", education.degree));
   titleGroup.append(createElement("p", "timeline-organization", `${education.institution}, ${education.location}`));
-  heading.append(titleGroup);
+  identity.append(titleGroup);
+  heading.append(identity);
   heading.append(createElement("p", "timeline-meta", education.period));
 
   const coursework = createElement("ul", "coursework-list");
