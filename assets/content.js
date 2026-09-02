@@ -32,6 +32,15 @@ window.portfolioContent = {
     }
   ],
   projects: [
+     {
+      status: "Lead Applications Engineer,  UEDCL",
+      title: "UEDCL Light App",
+      period: "Apr 2025 - Present",
+      description: "Lead applications engineering and development work supporting UEDCL's customer-facing digital utility services.",
+      tags: ["Utility", "Mobile", "Enterprise", "National Infrastructure"],
+      image: "/portfolio/assets/uedcl_light_app.jpg?v=20260502-3",
+      url: "https://play.google.com/store/search?q=uedcl%20light%20app&c=apps"
+    },
     {
       status: "Software Engineer - Mobile ,  Omni Tech",
       title: "PPDA App",
@@ -95,15 +104,7 @@ window.portfolioContent = {
       image: "/portfolio/assets/virah.jpg?v=20260502-3",
       url: "https://play.google.com/store/apps/details?id=com.virah.virahapp"
     },
-    {
-      status: "Lead Applications Engineer,  UEDCL",
-      title: "UEDCL Light App",
-      period: "Apr 2025 - Present",
-      description: "Lead applications engineering and development work supporting UEDCL's customer-facing digital utility services.",
-      tags: ["Utility", "Mobile", "Enterprise", "National Infrastructure"],
-      image: "/portfolio/assets/uedcl_light_app.jpg?v=20260502-3",
-      url: "https://play.google.com/store/search?q=uedcl%20light%20app&c=apps"
-    },
+   
     {
       status: "Undergraduate Dissertation, Makerere University",
       title: "Smart Wearable Assistive Vision System",
